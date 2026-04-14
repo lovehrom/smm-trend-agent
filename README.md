@@ -31,6 +31,23 @@ AI-powered trend discovery tool for social media marketers. Scrapes HackerNews, 
 **Database:** SQLite  
 **Scraping:** Custom parsers (API + web)
 
+
+## Key Implementation Details
+
+### Multi-Platform Scraping Engines
+- 5 dedicated scrapers: HackerNews (API), Reddit (API), Pinterest, Twitter/X, YouTube Shorts
+- Each scraper handles authentication, rate limiting, and data normalization independently
+
+### AI Content Analysis
+- LLM-powered scoring of viral potential and SMM relevance
+- Source validation — content authenticity verification before adding to results
+
+### Analytics & Export
+- Engagement metrics filtering (reach, recency, relevance score)
+- User feedback loop — track which ideas performed well to improve recommendations
+- Multi-format export (JSON, CSV)
+- Desktop GUI with Tkinter — tables, filters, search
+
 ## Setup
 
 `ash
